@@ -1,4 +1,5 @@
-Comparison of numerical and exact solutions for the 1D linear advection equation.
-The Gaussian pulse is advected over one domain length using a first-order upwind
-scheme. Increasing grid resolution (nx = 400, 800, 1600) reduces numerical diffusion
-and improves agreement with the exact solution.
+Grid convergence study for the 1D linear advection equation using a first-order upwind scheme.
+A Gaussian pulse is transported over one periodic domain length (t = 1). The numerical
+solutions for increasing grid resolutions (nx = 100, 200, 400, 800, 1600) approach the
+analytical solution. The coarse grids exhibit numerical diffusion, which decreases as the
+grid is refined.
