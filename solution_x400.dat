@@ -3,7 +3,7 @@
 # a = 1.000000e+00
 # L1 error = 9.959674e-03
 # Root mean square error = 1.954007e-02
-# Wall time = 5.881300e-03 seconds
+# Wall time = 3.774600e-03 seconds
 
 VARIABLES = "x" "Numerical_solution" "Exact_solution" "Error"
 ZONE I=400, F=POINT
