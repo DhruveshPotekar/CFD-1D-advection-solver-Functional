@@ -14,7 +14,7 @@ void writeSolutionWithExact(const char* filename);
 
 int main()
 {
-    int nx = 1600;
+    int nx = 400;
     double x_start = 0.0;
     double x_end = 1.0;
     double a = 1.0;
@@ -27,7 +27,7 @@ int main()
 
     runSolver();
 
-    writeSolutionWithExact("solution_x1600.dat");
+    writeSolutionWithExact("solution_x400.dat");
 
     return 0;
 }
